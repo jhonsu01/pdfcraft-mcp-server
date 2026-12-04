@@ -87,7 +87,7 @@
 
 ## 必要なもの
 
-- `pdfcraft-cli` 付きの **PdfCraft**（**0.4.0** で検証）。[対応プラットフォーム](#対応プラットフォーム) を参照
+- `pdfcraft-cli` 付きの **PdfCraft**（**0.23.2** で検証）。[対応プラットフォーム](#対応プラットフォーム) を参照
 - Node.js 20 以上（`.mcpb` でインストールする場合は Claude Desktop に同梱）
 
 ## インストール
@@ -162,7 +162,7 @@ npm run pack:codex  # Codex 用プラグイン zip
 Docker での Linux 検証（先に `pdfcraft-<バージョン>-linux-x86_64.tar.gz` を展開）：
 
 ```bash
-docker run --rm -v "$PWD:/work:ro" -v "/path/to/pdfcraft-0.4.0-linux-x86_64:/opt/pdfcraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 && node scripts/e2e.mjs"
+docker run --rm -v "$PWD:/work:ro" -v "/path/to/pdfcraft-0.23.2-linux-x86_64:/opt/pdfcraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 && node scripts/e2e.mjs"
 ```
 
 ## ライセンス

@@ -87,7 +87,7 @@ Positionen und Größen in **Punkt** (1/72 Zoll) von der **oberen linken Ecke** 
 
 ## Voraussetzungen
 
-- **PdfCraft** mit `pdfcraft-cli` (getestet mit **0.4.0**); siehe [Plattformen](#plattformen)
+- **PdfCraft** mit `pdfcraft-cli` (getestet mit **0.23.2**); siehe [Plattformen](#plattformen)
 - Node.js ≥ 20 (bei `.mcpb`-Installationen in Claude Desktop enthalten)
 
 ## Installation
@@ -162,7 +162,7 @@ npm run pack:codex  # Codex-Plugin-Zip
 Linux-Test in Docker (vorher `pdfcraft-<version>-linux-x86_64.tar.gz` entpacken):
 
 ```bash
-docker run --rm -v "$PWD:/work:ro" -v "/pfad/zu/pdfcraft-0.4.0-linux-x86_64:/opt/pdfcraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 && node scripts/e2e.mjs"
+docker run --rm -v "$PWD:/work:ro" -v "/pfad/zu/pdfcraft-0.23.2-linux-x86_64:/opt/pdfcraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 && node scripts/e2e.mjs"
 ```
 
 ## Lizenz
