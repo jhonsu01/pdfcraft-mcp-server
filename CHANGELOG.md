@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.0.4] - 2026-12-05
+### Fixed
+- `PDFCRAFT_DIR` naming a folder called like the app (e.g. `D:\Tools\PdfCraft`) was taken for the macOS executable and
+  the folder above it was searched, so `pdfcraft-cli` was not found. Now that only happens when the folder does not
+  hold the CLI.
+### Added
+- PdfCraft is also found in `C:\Program Files\ArtCraft\PdfCraft`, where the ArtCraft Launcher installs the Craft apps.
+### Verified
+- Windows 11: unit tests (new install-detection tests fail on 1.0.3) and every end-to-end check pass.
+
 ## [1.0.3] - 2026-10-13
 ### Added
 - DeepSeek Harness: the plugin folder in the Craft Bridges marketplace is also a Harness bundle (`cordis.patch.yml`

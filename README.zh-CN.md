@@ -28,7 +28,7 @@
 
 | 系统 | 需要安装的 PdfCraft 包 | 服务器会自动查找的位置（无需配置） | 状态 |
 | --- | --- | --- | --- |
-| **Windows** 10/11（x64、x86、arm64） | MSI 或便携版 zip | `C:\Program Files\PdfCraft`、`%LOCALAPPDATA%\Programs\PdfCraft`、`PATH` | ✅ 已验证（Windows 11） |
+| **Windows** 10/11（x64、x86、arm64） | MSI 或便携版 zip | `C:\Program Files\PdfCraft`、`C:\Program Files\ArtCraft\PdfCraft`、`%LOCALAPPDATA%\Programs\PdfCraft`、`PATH` | ✅ 已验证（Windows 11） |
 | **Linux**（x86_64、aarch64，glibc ≥ 2.35） | `.deb`、`.rpm` 或 `.tar.gz` | `/usr/bin`、`/usr/local/bin`、`/opt/pdfcraft/bin`、`~/.local/bin`、`PATH` | ✅ 已验证（Debian 12，无界面） |
 | **macOS** 11+（Apple 芯片和 Intel） | `.dmg`（应用）**以及** `pdfcraft-cli-<版本>-macos-universal.zip` | `/Applications/PdfCraft.app`、`/usr/local/bin`、`/opt/homebrew/bin`、`~/.local/bin`、`~/bin`、`PATH` | 🟡 已支持，尚未在 Mac 上实测 |
 

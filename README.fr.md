@@ -28,7 +28,7 @@ Projet frère de [filmcraft-mcp-server](https://github.com/jhonsu01/filmcraft-mc
 
 | Système | Paquet PdfCraft à installer | Où le serveur le trouve (sans réglage) | État |
 | --- | --- | --- | --- |
-| **Windows** 10/11 (x64, x86, arm64) | MSI ou zip portable | `C:\Program Files\PdfCraft`, `%LOCALAPPDATA%\Programs\PdfCraft`, `PATH` | ✅ Vérifié (Windows 11) |
+| **Windows** 10/11 (x64, x86, arm64) | MSI ou zip portable | `C:\Program Files\PdfCraft`, `C:\Program Files\ArtCraft\PdfCraft`, `%LOCALAPPDATA%\Programs\PdfCraft`, `PATH` | ✅ Vérifié (Windows 11) |
 | **Linux** (x86_64, aarch64, glibc ≥ 2.35) | `.deb`, `.rpm` ou `.tar.gz` | `/usr/bin`, `/usr/local/bin`, `/opt/pdfcraft/bin`, `~/.local/bin`, `PATH` | ✅ Vérifié (Debian 12, sans interface) |
 | **macOS** 11+ (Apple silicon et Intel) | `.dmg` (l'app) **et** `pdfcraft-cli-<version>-macos-universal.zip` | `/Applications/PdfCraft.app`, `/usr/local/bin`, `/opt/homebrew/bin`, `~/.local/bin`, `~/bin`, `PATH` | 🟡 Pris en charge, pas encore testé sur Mac |
 
